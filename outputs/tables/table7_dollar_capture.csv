@@ -1,0 +1,6 @@
+quantity,value
+center fixed-effect SD (count model),0.5765
+center fixed-effect SD (dollar-weighted model),0.8235
+correlation of center effects (count vs dollar),0.6132
+overall implementation rate (count),0.4582
+overall dollar capture rate,0.3719

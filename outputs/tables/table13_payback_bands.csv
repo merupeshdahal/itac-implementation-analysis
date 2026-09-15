@@ -1,0 +1,6 @@
+band,recommendations,share_pct,impl_rate_pct,median_cost,dollar_capture_pct
+under 0.5,13165,30.3,53.6,847,46.4
+0.5 to 1,6439,14.8,45,3155,37.8
+1 to 2,12445,28.6,45.5,3843,37.2
+2 to 3,4848,11.2,39.2,11549,27.8
+over 3,6582,15.1,36.5,24113,28.6

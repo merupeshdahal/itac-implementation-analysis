@@ -1,0 +1,11 @@
+# Built by the pipeline from raw_data/. Regenerate rather than commit: the
+# model cache alone runs to a few hundred megabytes.
+processed_data/
+
+# logs/ is committed on purpose. The data-quality reports are short, and they
+# let a reader check what the cleaning did without running anything.
+
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
