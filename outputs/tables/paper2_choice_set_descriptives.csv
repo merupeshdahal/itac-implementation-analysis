@@ -1,0 +1,10 @@
+metric,value
+assessments,5748.0
+recommendations,43479.0
+mean_menu_size,7.56
+median_menu_size,7.0
+share_menu_5plus,0.8634
+share_all_or_nothing,0.2244
+share_none_implemented,0.1695
+share_all_implemented,0.055
+share_with_within_variation,0.7756

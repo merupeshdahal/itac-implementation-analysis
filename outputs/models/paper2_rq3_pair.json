@@ -1,0 +1,42 @@
+{
+  "model": "pair_logit_both_implemented",
+  "n_pairs": 168875,
+  "n_assessments": 5729,
+  "coefficients": {
+    "(Intercept)": {
+      "coef": -0.0486,
+      "se": 0.1127,
+      "z": -0.4308,
+      "p": 0.6666,
+      "OR": 0.9526
+    },
+    "same_section": {
+      "coef": 0.1388,
+      "se": 0.0181,
+      "z": 7.6625,
+      "p": 0,
+      "OR": 1.1488
+    },
+    "log_joint_cost": {
+      "coef": -0.195,
+      "se": 0.011,
+      "z": -17.7799,
+      "p": 0,
+      "OR": 0.8228
+    },
+    "log_joint_savings": {
+      "coef": 0.0888,
+      "se": 0.0142,
+      "z": 6.2582,
+      "p": 0,
+      "OR": 1.0928
+    },
+    "order_distance": {
+      "coef": -0.0123,
+      "se": 0.0048,
+      "z": -2.5458,
+      "p": 0.0109,
+      "OR": 0.9878
+    }
+  }
+}

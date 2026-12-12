@@ -1,0 +1,21 @@
+variable,itac_source,level,used_in_model,notes
+implemented,RECC.IMPSTATUS,recommendation,outcome,"1 if I, 0 if N; P/K/missing excluded"
+total_annual_savings_real,"PSAVED+SSAVED+TSAVED+QSAVED, CPI-U",recommendation,yes (log),all four resource streams; real 2024 $
+recommended_cost_real,"IC_CAPITAL+IC_OTHER, CPI-U",recommendation,yes (log),recommended (pre-decision) cost; both parts missing => median-imputed + flag
+payback_years,recommended_cost / annual savings; RECC.PAYBACK fallback,recommendation,1A spec (log),computed: raw field only 4.6% populated FY2010-2022
+arc_type / arc_section / arc_group,RECC.ARC2 + ARC List V19.1,recommendation,yes (type dummies),taxonomy: energy mgmt / waste min / productivity
+primary_resource,RECC.PSOURCCODE,recommendation,yes (top-5 dummies),NONE when absent
+rebate_flag,RECC.REBATE,recommendation,control only,utility incentive is Paper 2 theme
+rec_order,RECC.AR_NUMBER,recommendation,"yes (z, capped 25)",position in the assessment report
+rec_cost_missing / savings_missing / payback_missing,derived,recommendation,yes,missingness indicators
+sales / employees / plant_area / prod_hours,ASSESS,facility,yes (log/z + flags),median-imputed with flags
+energy_cost / waste_cost,sum of ASSESS E*_plant_cost / W*_plant_cost,facility,yes (log),
+recc_count,ASSESS.RECC_COUNT_recc,facility,yes (z),recommendations per assessment
+sector_group / sector_name,ASSESS.NAICS + 2022 NAICS table,facility,yes (mfg dummy),31-33 merged
+STATE / region,ASSESS.STATE + Census regions,facility,region dummies,state collinear with center; state used in R robustness
+assessment_year,ASSESS.FY,facility,year dummies,FY2010-2022 main window
+CENTER,ASSESS.CENTER,center,random intercept,the grouping variable of the paper
+center_age_at_assessment,derived from ASSESS history,center,descriptive,pre-assessment info only
+center_prior_assessments,derived from ASSESS history,center,descriptive,strictly earlier years; avoids circularity
+outlier_top1pct,derived,recommendation,robustness filter,"top 1% cost/savings/payback flagged, not deleted"
+"EXCLUDED: IMPCOST, IMPDATE, IMP_COMM",RECC,-,never,post-outcome fields; leakage

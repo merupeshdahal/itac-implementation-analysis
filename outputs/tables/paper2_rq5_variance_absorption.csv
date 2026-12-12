@@ -1,0 +1,9 @@
+quantity,value
+center_variance_baseline,0.2334
+center_variance_with_portfolio,0.1804
+center_sd_baseline,0.4831
+center_sd_with_portfolio,0.4248
+pct_variance_absorbed,22.709
+pct_sd_absorbed,12.0847
+mor_baseline,1.5854
+mor_with_portfolio,1.4996

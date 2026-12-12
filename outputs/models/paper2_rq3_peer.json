@@ -1,0 +1,54 @@
+{
+  "model": "bundling_logit_clustered",
+  "n_obs": 32945,
+  "n_assessments": 5470,
+  "raw_lift": {
+    "rate_no_peer": 0.2497,
+    "rate_peer": 0.5858,
+    "lift": 0.3362
+  },
+  "coefficients": {
+    "(Intercept)": {
+      "coef": -1.1554,
+      "se": 0.0756,
+      "z": -15.2836,
+      "p": 0,
+      "OR": 0.3149
+    },
+    "any_peer_implemented": {
+      "coef": 0.5849,
+      "se": 0.0453,
+      "z": 12.9216,
+      "p": 0,
+      "OR": 1.7949
+    },
+    "assess_rate_excl_self": {
+      "coef": 2.5904,
+      "se": 0.0634,
+      "z": 40.8541,
+      "p": 0,
+      "OR": 13.335
+    },
+    "log_cost": {
+      "coef": -0.0911,
+      "se": 0.0152,
+      "z": -5.9957,
+      "p": 0,
+      "OR": 0.9129
+    },
+    "log_savings": {
+      "coef": 0.0454,
+      "se": 0.0149,
+      "z": 3.0488,
+      "p": 0.0023,
+      "OR": 1.0465
+    },
+    "log_payback": {
+      "coef": -0.2746,
+      "se": 0.0436,
+      "z": -6.2949,
+      "p": 0,
+      "OR": 0.7599
+    }
+  }
+}

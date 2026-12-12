@@ -1,0 +1,7 @@
+step,records_remaining,records_removed,reason
+All recommendations in database,168636,NA,0_all_recommendations
+Joined to a valid assessment record,168592,44,1_valid_assessment_join
+Known implementation status (I or N),159866,8726,2_known_status_I_N
+Assessment FY 2010-2022,43822,116044,3_window
+Non-missing center identifier,43822,0,4_nonmissing_center
+Centers with >= 100 known-status recs (final),43479,343,5_center_threshold

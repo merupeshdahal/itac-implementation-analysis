@@ -1,0 +1,229 @@
+{
+  "main": {
+    "n": 43479,
+    "centers": 37,
+    "rq2": {
+      "log_cost": {
+        "coef": -0.0844,
+        "se": 0.0146,
+        "OR": 0.919
+      },
+      "log_savings": {
+        "coef": -0.0352,
+        "se": 0.0152,
+        "OR": 0.965
+      },
+      "log_payback": {
+        "coef": -0.4037,
+        "se": 0.0407,
+        "OR": 0.668
+      },
+      "rec_order": {
+        "coef": -0.0389,
+        "se": 0.0045,
+        "OR": 0.962
+      },
+      "n_obs": 34951
+    },
+    "rq3": {
+      "rate_no_peer": 0.2497,
+      "rate_peer": 0.5858,
+      "lift": 0.3362,
+      "peer_coef": 0.5964,
+      "peer_se": 0.0476,
+      "peer_t": 12.5,
+      "n_obs": 32945
+    }
+  },
+  "full_hist": {
+    "n": 147503,
+    "centers": 57,
+    "rq2": {
+      "log_cost": {
+        "coef": -0.0282,
+        "se": 0.0065,
+        "OR": 0.972
+      },
+      "log_savings": {
+        "coef": -0.1197,
+        "se": 0.0052,
+        "OR": 0.887
+      },
+      "log_payback": {
+        "coef": -0.6191,
+        "se": 0.0157,
+        "OR": 0.538
+      },
+      "rec_order": {
+        "coef": -0.0569,
+        "se": 0.0024,
+        "OR": 0.945
+      },
+      "n_obs": 119173
+    },
+    "rq3": {
+      "rate_no_peer": 0.2741,
+      "rate_peer": 0.6154,
+      "lift": 0.3413,
+      "peer_coef": 0.6064,
+      "peer_se": 0.0269,
+      "peer_t": 22.5,
+      "n_obs": 104091
+    }
+  },
+  "pending_N": {
+    "n": 43479,
+    "centers": 37,
+    "rq2": {
+      "log_cost": {
+        "coef": -0.0844,
+        "se": 0.0146,
+        "OR": 0.919
+      },
+      "log_savings": {
+        "coef": -0.0352,
+        "se": 0.0152,
+        "OR": 0.965
+      },
+      "log_payback": {
+        "coef": -0.4037,
+        "se": 0.0407,
+        "OR": 0.668
+      },
+      "rec_order": {
+        "coef": -0.0389,
+        "se": 0.0045,
+        "OR": 0.962
+      },
+      "n_obs": 34951
+    },
+    "rq3": {
+      "rate_no_peer": 0.2497,
+      "rate_peer": 0.5858,
+      "lift": 0.3362,
+      "peer_coef": 0.5964,
+      "peer_se": 0.0476,
+      "peer_t": 12.5,
+      "n_obs": 32945
+    }
+  },
+  "thresh_50": {
+    "n": 43706,
+    "centers": 40,
+    "rq2": {
+      "log_cost": {
+        "coef": -0.0837,
+        "se": 0.0145,
+        "OR": 0.92
+      },
+      "log_savings": {
+        "coef": -0.0356,
+        "se": 0.0152,
+        "OR": 0.965
+      },
+      "log_payback": {
+        "coef": -0.4093,
+        "se": 0.0406,
+        "OR": 0.664
+      },
+      "rec_order": {
+        "coef": -0.0386,
+        "se": 0.0045,
+        "OR": 0.962
+      },
+      "n_obs": 35117
+    },
+    "rq3": {
+      "rate_no_peer": 0.2496,
+      "rate_peer": 0.5857,
+      "lift": 0.3362,
+      "peer_coef": 0.5981,
+      "peer_se": 0.0475,
+      "peer_t": 12.6,
+      "n_obs": 33102
+    }
+  },
+  "thresh_250": {
+    "n": 42543,
+    "centers": 32,
+    "rq2": {
+      "log_cost": {
+        "coef": -0.0848,
+        "se": 0.0148,
+        "OR": 0.919
+      },
+      "log_savings": {
+        "coef": -0.0355,
+        "se": 0.0154,
+        "OR": 0.965
+      },
+      "log_payback": {
+        "coef": -0.4075,
+        "se": 0.0413,
+        "OR": 0.665
+      },
+      "rec_order": {
+        "coef": -0.0382,
+        "se": 0.0045,
+        "OR": 0.963
+      },
+      "n_obs": 34363
+    },
+    "rq3": {
+      "rate_no_peer": 0.2497,
+      "rate_peer": 0.5848,
+      "lift": 0.3351,
+      "peer_coef": 0.6017,
+      "peer_se": 0.048,
+      "peer_t": 12.5,
+      "n_obs": 32385
+    }
+  },
+  "mfg_only": {
+    "n": 40183,
+    "centers": 37,
+    "rq2": {
+      "log_cost": {
+        "coef": -0.0865,
+        "se": 0.0151,
+        "OR": 0.917
+      },
+      "log_savings": {
+        "coef": -0.029,
+        "se": 0.0158,
+        "OR": 0.971
+      },
+      "log_payback": {
+        "coef": -0.4183,
+        "se": 0.0428,
+        "OR": 0.658
+      },
+      "rec_order": {
+        "coef": -0.0378,
+        "se": 0.0047,
+        "OR": 0.963
+      },
+      "n_obs": 32387
+    },
+    "rq3": {
+      "rate_no_peer": 0.2473,
+      "rate_peer": 0.583,
+      "lift": 0.3357,
+      "peer_coef": 0.6051,
+      "peer_se": 0.0493,
+      "peer_t": 12.3,
+      "n_obs": 30665
+    }
+  },
+  "main_lpm": {
+    "rq3": {
+      "rate_no_peer": 0.2497,
+      "rate_peer": 0.5858,
+      "lift": 0.3362,
+      "peer_coef": 0.1291,
+      "peer_se": 0.0107,
+      "peer_t": 12.1,
+      "n_obs": 32945
+    }
+  }
+}
