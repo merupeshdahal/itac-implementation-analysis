@@ -1,6 +1,18 @@
 # Implementation of energy assessment recommendations across U.S. Industrial Training and Assessment Centers
 
-Analysis code and data for the paper of that name, submitted to *Energy Policy*.
+Analysis code and data for two papers built on the public ITAC database:
+
+- **Paper 1**, *Statistical analysis of the implementation of energy assessment
+  recommendations across U.S. Industrial Training and Assessment Centers*:
+  `R/paper1/`, described below.
+- **Paper 2**, *How U.S. manufacturers choose which energy audit
+  recommendations to implement*: `R/paper2/`, described in its own section
+  further down.
+
+Paper 2 uses Paper 1's analytical dataset, deflator and figure style, so run
+Paper 1's pipeline first.
+
+## Paper 1
 
 The paper asks whether it matters which of the 37 university-based Centers
 performs an industrial energy assessment. It decomposes 43,479 recommendations
@@ -45,7 +57,9 @@ without changing how they run.
 
 | | |
 |---|---|
-| `R/paper1/` | the pipeline, numbered in run order |
+| `R/paper1/` | Paper 1's pipeline, numbered in run order |
+| `R/paper2/` | Paper 2's pipeline, numbered in run order |
+| `scripts/fig1_program_history.py` | Paper 1's Figure 1 (program history with real energy prices) |
 | `R/common/theme_itac.R` | figure styling |
 | `raw_data/` | inputs, unmodified |
 | `processed_data/` | built by the pipeline; not in version control |
@@ -55,7 +69,7 @@ without changing how they run.
 | `outputs/figure_data/` | the numbers behind each figure, one sheet per figure |
 | `outputs/appendix/` | the named Center mapping |
 | `docs/` | methods note and the Python-to-R reconciliation |
-| `reference/python/` | the retired first implementation, kept for comparison |
+| `reference/python/` | the retired first implementations, kept for comparison (`paper2/` for Paper 2) |
 
 ### What each script does
 
@@ -77,22 +91,32 @@ without changing how they run.
 ### Figure names
 
 Filenames are pipeline artifacts and stable; the numbers in the paper follow
-order of first mention, so the two do not match. Figures 1 and 2 in the paper
-are reprinted from previously published work by other authors and are not
-redistributed here.
+order of first mention, so the two do not match.
 
 | Paper | File in `outputs/figures/` |
 |---|---|
-| Figure 3 | `figB_program_history` |
-| Figure 4 | `fig11_energy_prices` |
-| Figure 5 | `fig3_funnel_plot` |
-| Figure 6 | `fig12_arc_group_implementation` |
-| Figure 7 | `fig13_payback_gradient` |
-| Figure 8 | `fig5_variance_decomposition` |
-| Figure 9 | `fig6_marginal_effects` |
-| Figure 10 | `fig7_dollar_capture` |
-| Figure 11 | `fig4_center_caterpillar` |
-| Figure 12 | `fig8_robustness` |
+| Figure 1 | `figB_program_history` (from `scripts/fig1_program_history.py`) |
+| Figure 2 | `fig11_energy_prices` |
+| Figure 3 | `fig3_funnel_plot` |
+| Figure 4 | `fig12_arc_group_implementation` |
+| Figure 5 | `fig13_payback_gradient` |
+| Figure 6 | `fig5_variance_decomposition` |
+| Figure 7 | `fig6_marginal_effects` |
+| Figure 8 | `fig7_dollar_capture` |
+| Figure 9 | `fig4_center_caterpillar` |
+| Figure 10 | `fig8_robustness` |
+
+Figure 1 is drawn in Python rather than R:
+
+```bash
+pip install pandas numpy matplotlib openpyxl
+python3 scripts/fig1_program_history.py
+```
+
+It needs the full-history dataset, which `R/paper1/09_robustness.R` builds; if
+that is missing the script builds it with the reference Python builder. Its
+energy prices are EIA Monthly Energy Review Tables 9.8 and 9.10, included in
+`raw_data/`, deflated to 2024 dollars with CPI-U.
 
 `outputs/figure_data/figure_data.xlsx` carries the plotted series for each of
 these, one sheet per figure, in plotting order and with columns named as the
@@ -127,7 +151,7 @@ It should not be read as a league table. The paper's own limitations section
 is explicit that implementation status is self-reported through client
 follow-up, that Centers may differ in follow-up diligence as well as in
 delivery, and that the two cannot be separated in these data. The intervals in
-Figure 11 are wide enough that fine distinctions in the middle of the
+Figure 9 are wide enough that fine distinctions in the middle of the
 distribution are not meaningful. The useful reading is which Centers are worth
 learning from, not which are worth criticising.
 
@@ -160,6 +184,22 @@ ggplot2 3.4.4    patchwork 1.2.0  systemfonts 1.0.5 readxl 1.4.3
 jsonlite 1.8.8   writexl 1.5.0    forcats 1.0.0     stringr 1.5.1
 ```
 
+## Paper 2
+
+```bash
+for f in R/paper2/0[1-7]_*.R; do Rscript "$f"; done
+Rscript R/paper2/10_validate.R
+```
+
+Additional packages: `survival`, `sandwich`, `lmtest`. `R/paper2/README.md`
+lists what each script does. `10_validate.R` checks every number the
+manuscript states against the artifact that produced it. Paper 2's figures
+are written as `outputs/figures/paper2_figN_*`, numbered as in the paper.
+
+`docs/PAPER_2_PYTHON_TO_R.md` compares the R pipeline against the retired
+Python one in `reference/python/paper2/`. Two results moved in the port, and
+the manuscript carries the corrected values.
+
 ## Licence
 
 Code is MIT licensed; see `LICENSE`. The ITAC database is a public work of the
@@ -170,4 +210,4 @@ reused with attribution.
 
 Dahal, R., Jnawali, S., Subnom, R., Li, H., Gopalakrishnan, B. Statistical
 analysis of the implementation of energy assessment recommendations across U.S.
-Industrial Training and Assessment Centers. Under review.
+Industrial Training and Assessment Centers. Manuscript in preparation.

@@ -55,7 +55,7 @@ theme_itac <- function(base_size = 9, base_family = ITAC_FONT) {
 }
 
 # Write both raster and vector versions of a figure at the same geometry.
-save_fig <- function(plot, stem, width, height, dir = "outputs/figures") {
+save_fig <- function(plot, stem, width, height, dir = "outputs/figures", dpi = 300) {
   # Figures carry no title: the caption states what the figure shows, and a
   # title on the panel duplicates it somewhere the typesetter does not control.
   # Refuse to write one rather than leave it to be removed later.
@@ -70,7 +70,7 @@ save_fig <- function(plot, stem, width, height, dir = "outputs/figures") {
   }
   dir.create(dir, showWarnings = FALSE, recursive = TRUE)
   ggsave(file.path(dir, paste0(stem, ".png")), plot,
-         width = width, height = height, dpi = 300, bg = "white")
+         width = width, height = height, dpi = dpi, bg = "white")
   ggsave(file.path(dir, paste0(stem, ".pdf")), plot,
          width = width, height = height, device = cairo_pdf, bg = "white")
   invisible(file.path(dir, stem))

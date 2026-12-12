@@ -1,0 +1,5 @@
+split,same_section_coef,se,t,n_pairs
+small_firm,0.03,0.004,7.56,84454
+large_firm,0.04,0.0042,9.62,84405
+high_joint_cost,0.0297,0.0036,8.16,84315
+low_joint_cost,0.0243,0.0039,6.23,83966

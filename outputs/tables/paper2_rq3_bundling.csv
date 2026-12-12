@@ -1,0 +1,9 @@
+metric,value
+rate_no_peer_impl,0.2497
+rate_peer_impl,0.5858
+lift,0.3362
+n_with_peers,32945
+peer_coef,0.5849
+peer_se,0.0453
+peer_z,12.9216
+peer_OR,1.7949

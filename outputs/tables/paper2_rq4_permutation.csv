@@ -1,0 +1,8 @@
+metric,value
+observed_coef,0.035
+perm_mean,-0
+perm_sd,0.0025
+perm_max,0.0075
+perm_p,0
+n_permutations,500
+n_ge_observed,0

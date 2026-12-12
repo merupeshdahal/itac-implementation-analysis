@@ -9,3 +9,5 @@ processed_data/
 .RData
 .Rproj.user/
 .DS_Store
+
+__pycache__/
