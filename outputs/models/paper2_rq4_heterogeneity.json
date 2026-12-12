@@ -1,0 +1,42 @@
+{
+  "medians": {
+    "employees": 126,
+    "joint_cost": 12203.55
+  },
+  "splits": {
+    "small_firm": {
+      "coef": 0.03,
+      "se": 0.004,
+      "t": 7.56,
+      "n": 84454
+    },
+    "large_firm": {
+      "coef": 0.04,
+      "se": 0.0042,
+      "t": 9.62,
+      "n": 84405
+    },
+    "high_joint_cost": {
+      "coef": 0.0297,
+      "se": 0.0036,
+      "t": 8.16,
+      "n": 84315
+    },
+    "low_joint_cost": {
+      "coef": 0.0243,
+      "se": 0.0039,
+      "t": 6.23,
+      "n": 83966
+    }
+  },
+  "contrasts": {
+    "small_minus_large": {
+      "diff": -0.01,
+      "z": -1.72
+    },
+    "highcost_minus_lowcost": {
+      "diff": 0.0054,
+      "z": 1.02
+    }
+  }
+}

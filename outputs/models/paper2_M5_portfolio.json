@@ -1,0 +1,38 @@
+{
+  "model": "M5_plus_center_portfolio",
+  "note": "Baseline refit in this session with lme4, not read from Paper 1's stored M5. The Python implementation compared against a variational Bayes baseline and is not comparable.",
+  "n_obs": 43479,
+  "center_variance": {
+    "baseline": 0.2334,
+    "with_portfolio": 0.1804
+  },
+  "center_sd": {
+    "baseline": 0.4831,
+    "with_portfolio": 0.4248
+  },
+  "pct_variance_absorbed": 22.71,
+  "pct_sd_absorbed": 12.08,
+  "coefficients": {
+    "c_report_length": {
+      "coef": -0.1192,
+      "se": 0.0898,
+      "z": -1.328,
+      "p": 0.1843,
+      "OR": 0.8877
+    },
+    "c_bundle_coherence": {
+      "coef": -0.2395,
+      "se": 0.0743,
+      "z": -3.223,
+      "p": 0.0013,
+      "OR": 0.787
+    },
+    "c_ordering_entropy": {
+      "coef": -0.0382,
+      "se": 0.0654,
+      "z": -0.584,
+      "p": 0.5594,
+      "OR": 0.9625
+    }
+  }
+}
