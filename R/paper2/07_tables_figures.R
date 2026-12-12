@@ -92,7 +92,7 @@ between <- bind_rows(
   tibble(term = "log_payback", !!!p1_fe("M5PB", "z_log_payback")),
   tibble(term = "rec_order",   !!!p1_fe("M5",   "z_rec_order"))
 ) |>
-  transmute(term, scope = "Between firms (Paper 1)",
+  transmute(term, scope = "Between firms",
             or = exp(est), lo = exp(est - 1.96 * se), hi = exp(est + 1.96 * se))
 
 within <- tbl("paper2_rq2_or_per_sd.csv") |>
@@ -104,7 +104,7 @@ LBL <- c(log_cost = "Cost", log_savings = "Savings",
 
 fig2_dat <- bind_rows(between, within) |>
   mutate(label = factor(LBL[term], levels = rev(unname(LBL))),
-         scope = factor(scope, levels = c("Within report", "Between firms (Paper 1)")))
+         scope = factor(scope, levels = c("Within report", "Between firms")))
 
 p2 <- ggplot(fig2_dat, aes(or, label, colour = scope)) +
   geom_vline(xintercept = 1, colour = ITAC_GRAY, linetype = "dashed", linewidth = 0.3) +
@@ -112,7 +112,7 @@ p2 <- ggplot(fig2_dat, aes(or, label, colour = scope)) +
                  position = position_dodge(width = 0.55)) +
   geom_point(size = 1.6, position = position_dodge(width = 0.55)) +
   scale_colour_manual(values = c("Within report" = ITAC_BLUE,
-                                 "Between firms (Paper 1)" = ITAC_ORANGE), name = NULL) +
+                                 "Between firms" = ITAC_ORANGE), name = NULL) +
   labs(x = "Odds ratio per standard deviation", y = NULL) +
   theme_itac(base_size = 11) + theme(legend.position = "bottom")
 
